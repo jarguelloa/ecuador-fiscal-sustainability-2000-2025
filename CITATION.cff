@@ -3,9 +3,13 @@ message: "Si usa este material, cite el artículo y este repositorio."
 title: "Sostenibilidad fiscal del SPNF ecuatoriano, 2000-2025: código y datos de la función de reacción de Bohn"
 type: software
 version: 1.0.0
-date-released: 2026-12-11
+date-released: "2026-12-12"
+doi: "10.5281/zenodo.25114717"
+identifiers:
+  - description: "DOI conceptual que agrupa todas las versiones."
+    type: doi
+    value: "10.5281/zenodo.25114716"
 license: MIT
-repository-code: "https://github.com/jarguelloa/ecuador-fiscal-sustainability-2000-2025"
 authors:
   - family-names: "Arguello Alvarado"
     given-names: "Javier Aaron"
