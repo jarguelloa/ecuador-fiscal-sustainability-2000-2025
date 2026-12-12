@@ -10,7 +10,3 @@
   "license": "MIT",
   "language": "spa",
   "keywords": ["sostenibilidad fiscal", "función de reacción fiscal", "Bohn", "dolarización", "Ecuador", "quiebres estructurales", "wild bootstrap", "fiscal sustainability"],
-  "related_identifiers": [
-    {"identifier": "https://github.com/jarguelloa/ecuador-fiscal-sustainability-2000-2025", "relation": "isSupplementTo", "scheme": "url"}
-  ]
-}
