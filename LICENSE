@@ -20,6 +20,7 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-The license above covers the code (R/, python/, run_all.R). The files in data/
-reproduce figures published by third parties and keep the terms of their
-original sources; see data/README.md.
+The MIT License above applies exclusively to the source code in the R/, python/, 
+and run_all.R files. It does not apply to the datasets in data/, which contain 
+data reproduced or compiled from third-party sources. These datasets retain their 
+respective source attribution, licenses, and reuse conditions. See data/README.md for details.
