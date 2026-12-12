@@ -1,0 +1,16 @@
+"Indicador","Valor"
+"DE r implícita real (pp)",10.5260585206048
+"DE r efectiva nominal (pp)",0.807680423599995
+"DE r efectiva real (pp)",5.74931987204311
+"Razón DE implícita / efectiva nominal",13.0324546850945
+"Razón DE implícita / efectiva real",1.83083543008092
+"Correlación r implícita vs. efectiva nominal 2001-2025",-0.0335987200860228
+"Correlación r implícita vs. efectiva real 2001-2025",-0.0141398031375954
+"Correlación r implícita vs. efectiva real 2001-2019",-0.0429617764464661
+"r efectiva nominal mínima",3.08
+"r efectiva nominal máxima",6.29
+"Años con ASF < 0",12
+"ASF medio 2020-2025 (pp PIB)",-1.87524982665465
+"Años con |ASF| > 5 pp",3
+"Años con |ASF| > 5 pp, serie del BCE sin ajustar",4
+"Años con r efectiva real < g real",16

@@ -1,0 +1,7 @@
+"Test","H0","Estadistico","p_valor","Conclusion"
+"Durbin-Watson","Sin autocorrelación de orden 1",0.774829757686951,5.78987676909393e-05,"Se rechaza H0 (5%)"
+"Breusch-Godfrey (orden 2)","Sin autocorrelación de orden <= 2",9.50493661903485,0.00863036647528873,"Se rechaza H0 (5%)"
+"Shapiro-Wilk","Residuos normales",0.96505993695529,0.524091811773046,"No se rechaza H0 (5%)"
+"ARCH-LM (q = 2)","Sin efectos ARCH",1.98985221386242,0.369750765553385,"No se rechaza H0 (5%)"
+"Breusch-Pagan","Homocedasticidad",6.19354219409091,0.185153147708384,"No se rechaza H0 (5%)"
+"RESET (potencias 2-3)","Especificación correcta",0.497772480197707,0.616008533739813,"No se rechaza H0 (5%)"

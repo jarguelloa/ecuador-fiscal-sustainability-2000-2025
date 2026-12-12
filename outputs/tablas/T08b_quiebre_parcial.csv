@@ -1,0 +1,4 @@
+"Especificacion","supF","ultimo_anio_regimen1","p_supF_boot","Chow_2014_2015_F","gl1","gl2","p_Chow_F","p_Chow_boot"
+"Solo rho cambia (const, gap, oil y D_2020 fijos)",9.88345818482106,2011,0.043,4.42279312116306,1,19,0.0490179307123742,0.101
+"rho y constante cambian (gap, oil y D_2020 fijos)",18.4007288282087,2012,0.027,5.1125487618234,2,18,0.0174475111815964,0.134
+"Todos cambian excepto D_2020 (fijo)",14.4815979958573,2012,0.019,4.05728891011375,4,16,0.0185524717833609,0.109

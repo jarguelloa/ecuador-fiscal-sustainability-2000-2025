@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "Si usa este material, cite el artículo y este repositorio."
+title: "Sostenibilidad fiscal del SPNF ecuatoriano, 2000-2025: código y datos de la función de reacción de Bohn"
+type: software
+version: 1.0.0
+date-released: 2026-12-11
+license: MIT
+repository-code: "https://github.com/jarguelloa/ecuador-fiscal-sustainability-2000-2025"
+authors:
+  - family-names: "Arguello Alvarado"
+    given-names: "Javier Aaron"
+    affiliation: "Investigador independiente"
+    orcid: "https://orcid.org/0009-0002-6958-537X"
+  - family-names: "Bustos Chiliquinga"
+    given-names: "Gabriela Valeria"
+    affiliation: "Universidad Estatal de Milagro"
+    orcid: "https://orcid.org/0000-0002-3746-9422"
+keywords:
+  - sostenibilidad fiscal
+  - función de reacción fiscal
+  - Bohn
+  - dolarización
+  - Ecuador
+  - quiebres estructurales
+  - wild bootstrap
+preferred-citation:
+  type: article
+  title: "Del shock petrolero a la sostenibilidad fiscal: trayectoria, ajuste y restricciones de la política fiscal ecuatoriana, 2000-2025"
+  authors:
+    - family-names: "Arguello Alvarado"
+      given-names: "Javier Aaron"
+      orcid: "https://orcid.org/0009-0002-6958-537X"
+    - family-names: "Bustos Chiliquinga"
+      given-names: "Gabriela Valeria"
+      orcid: "https://orcid.org/0000-0002-3746-9422"
+  journal: "Cuestiones Económicas"
+  publisher:
+    name: "Banco Central del Ecuador"
+  status: in-press

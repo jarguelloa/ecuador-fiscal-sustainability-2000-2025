@@ -1,0 +1,5 @@
+"Contraste","Estadistico","p_valor","Lectura"
+"HAC, bilateral (H1: rho3 != 0)",-0.559279474031961,0.582504267132344,"No se rechaza H0"
+"HAC, unilateral (H1: rho3 < 0)",-0.559279474031961,0.291252133566172,"No se rechaza H0"
+"Bootstrap i.i.d.: P(rho3 >= 0)",NA,0.239239239239239,"No se rechaza H0"
+"Bootstrap dependiente: P(rho3 >= 0)",NA,0.281281281281281,"No se rechaza H0"

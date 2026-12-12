@@ -1,0 +1,15 @@
+{
+  "title": "Sostenibilidad fiscal del SPNF ecuatoriano, 2000-2025: código y datos de la función de reacción de Bohn",
+  "upload_type": "software",
+  "description": "<p>Material suplementario del artículo «Del shock petrolero a la sostenibilidad fiscal: trayectoria, ajuste y restricciones de la política fiscal ecuatoriana, 2000-2025» (Cuestiones Económicas, Banco Central del Ecuador, en prensa).</p><p>Reproduce todas las tablas y figuras del artículo: función de reacción fiscal de Bohn (1998) para el Sector Público No Financiero bajo dolarización, con errores HAC de Newey-West, Wild Bootstrap i.i.d. y bootstrap salvaje dependiente (Shao, 2010), quiebres estructurales (Bai-Perron, supF parcial, Chow, CUSUM y CUSUMSQ), ciclicidad de la postura fiscal discrecional y diferencial (r − g). Incluye los datos por fuente (BCE, Paredes et al., 2023, y Banco Mundial), el código en R y Python y las salidas de la última ejecución.</p>",
+  "creators": [
+    {"name": "Arguello Alvarado, Javier Aaron", "affiliation": "Investigador independiente", "orcid": "0009-0002-6958-537X"},
+    {"name": "Bustos Chiliquinga, Gabriela Valeria", "affiliation": "Universidad Estatal de Milagro", "orcid": "0000-0002-3746-9422"}
+  ],
+  "license": "MIT",
+  "language": "spa",
+  "keywords": ["sostenibilidad fiscal", "función de reacción fiscal", "Bohn", "dolarización", "Ecuador", "quiebres estructurales", "wild bootstrap", "fiscal sustainability"],
+  "related_identifiers": [
+    {"identifier": "https://github.com/jarguelloa/ecuador-fiscal-sustainability-2000-2025", "relation": "isSupplementTo", "scheme": "url"}
+  ]
+}
